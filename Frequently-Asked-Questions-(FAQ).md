@@ -47,7 +47,7 @@ This page lists a few common-occurring user questions in relation to Parcels. Th
 ### External Parcels Usage
 
 * (How) can I use Parcels trajectory data outside of Parcels ?
-* (How) can I use Parcels trajectories in e.g. scikits-learn ?
+* (How) can I use Parcels trajectories in e.g. [scikits-learn](https://scikit-learn.org/stable/) ?
 * (How) can I use Parcels trajectories in deep learning ?
 
 ### Parallelization & High-Performance Computing (HPC)
