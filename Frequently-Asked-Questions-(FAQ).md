@@ -41,8 +41,8 @@ This page lists a few common-occurring user questions in relation to Parcels. Th
 * How can I plot the positions of certain particles with a landmass-bound visual context ?
 * Where can I find inspiration on hydrodynamic visualisation and plotting scripts ?
 * (How) can I visualize Parcels trajectories in GIS software packages ?
-* (How) can I visualize Parcels trajectories other Python packages (e.g. Plotly) ?
-* (How) can I visualize Parcels trajectories in ParaView ?
+* (How) can I visualize Parcels trajectories other Python packages (e.g. [Plotly](https://plotly.com/)) ?
+* (How) can I visualize Parcels trajectories in [ParaView](https://www.paraview.org/) ?
 
 ### External Parcels Usage
 
