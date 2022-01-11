@@ -1,0 +1,55 @@
+This page lists a few common-occurring user questions in relation to Parcels. This includes questions on pre-processing, file handling, fieldsets, kernels and kernel functions, post-processing, plotting and data reuse. For each questions, we provide a short answer and a list to the related code snipped (here in this repository) or example and tutorial (in the main [Parcels page](https://oceanparcels.org/)) that answers the questions and demonstrates in code how to approach the problem.
+
+### Pre-Processing
+
+* How can I convert irregular-gridded fields (e.g. curvilinear grids) into regular-gridded fields (e.g. A-grid) ?
+* How can I calculate the distance to land cells (i.e. distance to coastline) ?
+
+### FieldSets
+
+* How can I use fieldsets outside the pre-defined norm (i.e. CMEMS, NEMO or POP) ?
+* How can I create and use my own matrix data as fields ?
+* How can I use GIS products (e.g. river data; country indicators; 5-mile zones) in Parcels ?
+* How can I get a mask of coastal cells from hydrodynamic data ?
+* How can I enable the automatic use of `Dask`'s chunking and dynamic loading for FieldSets in Parcels ?
+
+### ParticleSet
+
+* How can I release _x_ particles per field-input grid cell ?
+* How can I periodically release _M_ particles in a particle set with initially _N_ particles ?
+* (How) can I dynamically add particles during runtime ?
+
+### Kernels
+
+* How can I add simple brownian motion-diffusion to any Parcels simulation ?
+* How do I setup different diffusion kernels (e.g. Euler-Maruyama; Milstein-1) for CMEMS ?
+* How do I setup different diffusion kernels (e.g. Euler-Maruyama; Milstein-1) for NEMO ?
+* How could I setup different diffusion kernels (e.g. Euler-Maruyama; Milstein-1) any external, arbitrary hydrodynamic field ?
+
+### Post-Processing
+
+* How can I read the Parcels trajectory output outside Parcels, in Python ?
+* What's the structure and meaning of all the trajectory entries in a Parcels output file ?
+* How can I (efficiently) bin my continuous trajectory data in discrete cells ?
+* How can I calculate the histogram of a single flow variable (i.e. trajectory attribute) ?
+* How can I calculate the joint histogram of two independent variables ?
+* How can I simply interpolate non-gridded trajectory data on a target regular grid ?
+* How can I use Parcels to convert a curvilinear hydrodynamic field into a regular-gridded field ?
+
+### Plotting
+
+* How can I plot the positions of certain particles with a landmass-bound visual context ?
+* Where can I find inspiration on hydrodynamic visualisation and plotting scripts ?
+* (How) can I visualize Parcels trajectories in GIS software packages ?
+* (How) can I visualize Parcels trajectories other Python packages (e.g. Plotly) ?
+* (How) can I visualize Parcels trajectories in ParaView ?
+
+### External Parcels Usage
+
+* (How) can I use Parcels trajectory data outside of Parcels ?
+* (How) can I use Parcels trajectories in e.g. scikits-learn ?
+* (How) can I use Parcels trajectories in deep learning ?
+
+### Parallelization & High-Performance Computing (HPC)
+
+(to come)
