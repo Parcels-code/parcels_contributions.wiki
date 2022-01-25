@@ -3,7 +3,7 @@ This page lists a few common-occurring user questions in relation to Parcels. Th
 ### Pre-Processing
 
 * How can I convert irregular-gridded fields (e.g. curvilinear grids) into regular-gridded fields (e.g. A-grid) ?
-* How can I calculate the distance to land cells (i.e. distance to coastline) ?
+* How can I calculate the distance to land cells (i.e. distance to coastline) ? <br>
 [Example 1](https://github.com/OceanParcels/parcels_contributionsSnippets/distance_to_land.py) 
 
 ### FieldSets
