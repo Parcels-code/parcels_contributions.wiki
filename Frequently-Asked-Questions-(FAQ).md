@@ -37,6 +37,14 @@ The Parcel's way is similar to [field sampling](https://nbviewer.org/github/Ocea
 * How can I release _x_ particles per field-input grid cell ?
 * How can I periodically release _M_ particles in a particle set with initially _N_ particles ?
 * (How) can I dynamically add particles during runtime ?
+<details>
+  <summary> Answer </summary>
+
+There are different use cases. First, there is in Parcels the built-in possibility to (re-)release the initially-created particles of a particle set anew. This is controlled by the `releasedt` parameter in `Fieldset.execute(...)`. This method is an unconditional release, purely based on a periodic timer, and releases *all* particles initially created again. A tutorial is found on the [oceanparcels website](https://oceansparcels.org) for [delayed particle release](https://nbviewer.org/github/OceanParcels/parcels/blob/master/parcels/examples/tutorial_delaystart.ipynb).
+
+In order to steer the release of particles, one needs to perform the time integration and release of particles outside the `Particles.execute(...)` loop. A code example on it is soon to come.
+
+</details>
 
 ### Kernels
 
