@@ -58,8 +58,11 @@ In order to steer the release of particles, one needs to perform the time integr
 * How can I read the Parcels trajectory output outside Parcels, in Python ?
 <details>
   <summary> Answer </summary>
+
 A basic tutorial of loading and analyzing Parcels output with Python (using xarray or netCDF4) is available [here](https://nbviewer.org/github/OceanParcels/parcels/blob/master/parcels/examples/tutorial_output.ipynb)
+
 </details>
+
 * What's the structure and meaning of all the trajectory entries in a Parcels output file ?
 * How can I (efficiently) bin my continuous trajectory data in discrete cells ?
 * How can I calculate the histogram of a single flow variable (i.e. trajectory attribute) ?
