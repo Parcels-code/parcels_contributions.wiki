@@ -11,8 +11,13 @@ The basic idea to do it is either to use `scipy.spatial` and SciPy's nD-interpol
 The Parcel's way is similar to [field sampling](https://nbviewer.org/github/OceanParcels/parcels/blob/master/parcels/examples/tutorial_sampling.ipynb) on [the webpage](https://oceanparcels.org). More extensive examples to do this, and also doing this with SciPy, are soon gonna come.
   </p>
 </details>
-* How can I calculate the distance to land cells (i.e. distance to coastline) ? <br>
-[Example 1](https://github.com/OceanParcels/parcels_contributions/tree/master/Snippets/distance_to_land.py) 
+* How can I calculate the distance to land cells (i.e. distance to coastline) ?
+<details>
+  <summary> Answer </summary>
+  <p>
+[Python example to compute distance to land](https://github.com/OceanParcels/parcels_contributions/tree/master/Snippets/distance_to_land.py)
+  </p>
+</details>
 
 ### FieldSets
 
