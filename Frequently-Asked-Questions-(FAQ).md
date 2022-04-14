@@ -3,6 +3,14 @@ This page lists a few common-occurring user questions in relation to Parcels. Th
 ### Pre-Processing
 
 * How can I convert irregular-gridded fields (e.g. curvilinear grids) into regular-gridded fields (e.g. A-grid) ?
+<details>
+  <summary> Answer </summary>
+  <p>
+The basic idea to do it is either to use `scipy.spatial` and SciPy's nD-interpolation routines, or to use parcels.
+
+The Parcel's way is similar to [field sampling](https://nbviewer.org/github/OceanParcels/parcels/blob/master/parcels/examples/tutorial_sampling.ipynb) on [the webpage](https://oceanparcels.org). More extensive examples to do this, and also doing this with SciPy, are soon gonna come.
+  </p>
+</details>
 * How can I calculate the distance to land cells (i.e. distance to coastline) ? <br>
 [Example 1](https://github.com/OceanParcels/parcels_contributions/tree/master/Snippets/distance_to_land.py) 
 
