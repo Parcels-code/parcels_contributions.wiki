@@ -64,6 +64,13 @@ A basic tutorial of loading and analyzing Parcels output with Python (using xarr
 </details>
 
 * What's the structure and meaning of all the trajectory entries in a Parcels output file ?
+<details>
+  <summary> Answer </summary>
+
+An explanation of the structure of the trajectory entries can be found in [this](https://nbviewer.org/github/OceanParcels/parcels/blob/master/parcels/examples/tutorial_output.ipynb#Trajectory-data-structure) tutorial.
+
+</details>
+
 * How can I (efficiently) bin my continuous trajectory data in discrete cells ?
 * How can I calculate the histogram of a single flow variable (i.e. trajectory attribute) ?
 * How can I calculate the joint histogram of two independent variables ?
