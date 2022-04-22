@@ -45,10 +45,32 @@ This page lists a few common-occurring user questions in relation to Parcels. Th
 
 ### Kernels
 
-* How can I add simple brownian motion-diffusion to any Parcels simulation ?
-* How do I setup different diffusion kernels (e.g. Euler-Maruyama; Milstein-1) for CMEMS ?
-* How do I setup different diffusion kernels (e.g. Euler-Maruyama; Milstein-1) for NEMO ?
-* How could I setup different diffusion kernels (e.g. Euler-Maruyama; Milstein-1) any external, arbitrary hydrodynamic field ?
+* <details>
+  <summary> How can I add uniform diffusion (simple Brownian motion) to any Parcels simulation ? </summary>
+  <p>
+  Parcels has a built-in `DiffusionUniformKh` kernel for this. To use it, you must first add the uniform horizontal diffusivities to your fieldset:
+
+  ```python
+  fieldset.add_constant_field("Kh_zonal", 1, mesh="flat")
+  fieldset.add_constant_field("Kh_meridional", 1, mesh="flat")
+  ```
+  Make sure to set `mesh` to `"flat"` or `"spherical"` depending on your setup. The value should be given in m^2/s, as Parcels automatically takes care of unit conversion. In practice, `Kh_meridional` and `Kh_zonal` are often equal, but they are passed separately as this is not always the case.
+
+  You can add the `DiffusionUniformKh` on top of one of the advection kernels, such as `AdvectionRK4` by chaining the kernels together using the `+` operator.
+
+  Parcels also supports spatially varying diffusivities. In that case, more complicated Kernels should be used. See the [diffusion tutorial](https://nbviewer.org/github/OceanParcels/parcels/blob/master/parcels/examples/tutorial_diffusion.ipynb) for more information.
+  </p>
+  </details>
+
+* <details>
+  <summary> How do I set up spatially varying diffusion ? </summary>
+  <p>
+  In the case that you have spatially varying diffusivities as model output, you can use advection-diffusion kernels that take this into account. We support the Euler-Maruyama and first order Milstein (Milstein-1) advection-diffusion schemes. Information on how to use these is found in the [diffusion tutorial](https://nbviewer.org/github/OceanParcels/parcels/blob/master/parcels/examples/tutorial_diffusion.ipynb).
+  
+  In brief, you can load in your diffusivity fields as regular parcels `Field`s, and use the `AdvectionDiffusionEM` and `AdvectionDiffusionM1` kernels. These kernels include both (Euler-like) advection and diffusion. Gradients in the diffusivity field are taken into account.
+  </p>
+  </details>
+
 
 ### Post-Processing
 
