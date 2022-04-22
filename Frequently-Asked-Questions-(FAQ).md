@@ -65,6 +65,7 @@ This page lists a few common-occurring user questions in relation to Parcels. Th
 * <details>
   <summary> How do I set up spatially varying diffusion ? </summary>
   <p>
+
   In the case that you have spatially varying diffusivities as model output, you can use advection-diffusion kernels that take this into account. We support the Euler-Maruyama and first order Milstein (Milstein-1) advection-diffusion schemes. Information on how to use these is found in the [diffusion tutorial](https://nbviewer.org/github/OceanParcels/parcels/blob/master/parcels/examples/tutorial_diffusion.ipynb).
   
   In brief, you can load in your diffusivity fields as regular parcels `Field`s, and use the `AdvectionDiffusionEM` and `AdvectionDiffusionM1` kernels. These kernels include both (Euler-like) advection and diffusion. Gradients in the diffusivity field are taken into account.
