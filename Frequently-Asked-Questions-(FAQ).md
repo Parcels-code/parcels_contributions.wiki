@@ -39,7 +39,7 @@ This page lists a few common-occurring user questions in relation to Parcels. Th
 
   There are different use cases. First, there is in Parcels the built-in possibility to (re-)release the initially-created particles of a particle set anew. This is controlled by the `releasedt` parameter in `Fieldset.execute(...)`. This method is an unconditional release, purely based on a periodic timer, and releases *all* particles initially created again. A tutorial is found on the [oceanparcels website](https://oceansparcels.org) for [delayed particle release](https://nbviewer.org/github/OceanParcels/parcels/blob/master/parcels/examples/tutorial_delaystart.ipynb).
 
-  In order to steer the release of particles, one needs to perform the time integration and release of particles outside the `Particles.execute(...)` loop. A code example on it is soon to come.
+  In order to steer the release of particles, one needs to perform the time integration and release of particles outside the `Particles.execute(...)` loop. A [code example](https://github.com/OceanParcels/parcels_contributions/blob/master/Examples/example_conditional_new_particles.ipynb) on it is provided by Victor Onink in the parcels_contributions repository.
 
   </details>
 
