@@ -94,6 +94,12 @@ This page lists a few common-occurring user questions in relation to Parcels. Th
 * How can I calculate the joint histogram of two independent variables ?
 * How can I simply interpolate non-gridded trajectory data on a target regular grid ?
 * <details>
+  <summary> How can I reinterpolate regular-gridded fields on new grids with common Python packages ? </summary>
+
+  A [snipped](https://github.com/OceanParcels/parcels_contributions/blob/master/Snippets/regular_grid_interpolation.py) illustrates how to efficiently re-interpolate field data using SciPy, NumPy etc. without the need for a full-scale particle-based resample, which is more time consuming for those simple use cases.
+
+</details>
+* <details>
   <summary> How can I use Parcels to convert a curvilinear hydrodynamic field into a regular-gridded field ? </summary>
 
   A [snippet](https://github.com/OceanParcels/parcels_contributions/blob/master/Snippets/regular_grid_sample.py) of how Parcels can be used to fully resample an arbitrarily (i.e. A/B/C-)gridded hydrodynamic model into a regular-rectangular gridded model (i.e. A-grid) is located as a snippet in the parcels_contributions repository.
