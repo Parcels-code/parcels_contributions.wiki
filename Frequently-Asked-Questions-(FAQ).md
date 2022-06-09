@@ -99,6 +99,7 @@ This page lists a few common-occurring user questions in relation to Parcels. Th
   A [snipped](https://github.com/OceanParcels/parcels_contributions/blob/master/Snippets/regular_grid_interpolation.py) illustrates how to efficiently re-interpolate field data using SciPy, NumPy etc. without the need for a full-scale particle-based resample, which is more time consuming for those simple use cases.
 
 </details>
+
 * <details>
   <summary> How can I use Parcels to convert a curvilinear hydrodynamic field into a regular-gridded field ? </summary>
 
